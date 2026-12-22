@@ -18,6 +18,7 @@
     {
       "binding": "DB",
       "database_name": "cap-workers",
+      "database_id": "6ba2732d-c78e-4c7d-a2b8-e8cf6cb127d9",
       "migrations_dir": "migrations"
     }
   ],
